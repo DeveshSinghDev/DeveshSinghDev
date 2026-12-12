@@ -1,21 +1,26 @@
-# Hi, I'm Devesh Singh 👋
+<img align="right" src="coder.svg" width="300" alt="Animated terminal illustration" />
 
-**3rd year B.Tech Computer Science and Engineering student** from Delhi NCR, India.
+[![Typing headline](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36F28F&width=480&height=40&lines=Hey+there%2C+I'm+Devesh+%F0%9F%91%8B)](https://github.com/DeveshSinghDev)
 
-I'm interested in software development, open-source technologies and cybersecurity. I enjoy learning by building projects and exploring existing codebases.
+**Frontend Developer and Cybersecurity Enthusiast**<br>
+Building for the web, curious about how it can be secured.
 
-## 🚀 Currently Building: WireframeAI
+## 👨‍💻 About Me
 
-An AI-powered UI-to-code platform that turns hand-drawn wireframes and text prompts into production-ready React and Tailwind CSS code.
+I'm Devesh Singh, a 3rd year B.Tech Computer Science and Engineering student from Delhi NCR, India.
 
-**Draw your interface → Generate code → Preview → Export**
+I work with React and Tailwind CSS on the frontend, and I spend time with Linux, networking and Wireshark. I enjoy learning by building projects and exploring existing codebases.
 
-## 🛠️ Skills
+- 🔭 Currently building **WireframeAI**
+- 🔐 Interested in cybersecurity and open source
+
+---
+
+## 🛠️ Tech Stack
 
 **Frontend**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
@@ -28,7 +33,24 @@ An AI-powered UI-to-code platform that turns hand-drawn wireframes and text prom
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Networking](https://img.shields.io/badge/Networking-005571?style=for-the-badge)
 
+---
+
+## 💻 Projects
+
+### 🎯 WireframeAI: AI-Powered UI-to-Code Platform
+
+WireframeAI converts hand-drawn wireframes and text prompts into production-ready React and Tailwind CSS code.
+
+**What it does:**
+- ✏️ Lets you draw your interface
+- ⚡ Generates React and Tailwind CSS code
+- 👀 Previews the output
+- 📦 Exports the final project
+
+---
+
 ## 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/devesh-singh-787b72240/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/singhdevesh_13)
+
