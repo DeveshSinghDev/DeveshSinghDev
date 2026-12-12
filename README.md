@@ -49,6 +49,18 @@ WireframeAI converts hand-drawn wireframes and text prompts into production-read
 
 ---
 
+## 💼 Experience
+
+### Intern at [Stulo](https://stulo.in)
+
+Built 4 website pages that are live on stulo.in:
+- [Careers](https://stulo.in/career/)
+- [Brand Solutions](https://stulo.in/brand-solutions)
+- [Life at Stulo](https://stulo.in/life-at-stulo)
+- [Internship](https://stulo.in/internship)
+
+---
+
 ## 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/devesh-singh-787b72240/)
