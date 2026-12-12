@@ -1,4 +1,4 @@
-<img align="right" src="coder.svg" width="300" alt="Animated terminal illustration" />
+<img align="right" src="coder.gif" width="300" alt="Developer working on a laptop" />
 
 [![Typing headline](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36F28F&width=480&height=40&lines=Hey+there%2C+I'm+Devesh+%F0%9F%91%8B)](https://github.com/DeveshSinghDev)
 
